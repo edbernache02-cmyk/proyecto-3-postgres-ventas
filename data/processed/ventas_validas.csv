@@ -1,0 +1,9 @@
+fecha,cliente,producto,cantidad,precio_unitario,ciudad,total_venta,iva
+2026-01-03,Ana Lopez,Laptop,1,14500.0,Ciudad de Mexico,14500.0,2320.0
+2026-01-04,Carlos Ruiz,Mouse,2,250.5,Guadalajara,501.0,80.16
+2026-01-05,Mariana Torres,Teclado,1,780.0,Monterrey,780.0,124.8
+2026-01-06,Jose Perez,Monitor,1,4200.0,Puebla,4200.0,672.0
+2026-01-07,Lucia Gomez,Mouse,3,250.5,Ciudad de Mexico,751.5,120.24
+2026-01-08,Carlos Ruiz,Laptop,1,14500.0,Guadalajara,14500.0,2320.0
+2026-01-09,Ana Lopez,Teclado,2,780.0,Ciudad de Mexico,1560.0,249.6
+2026-01-10,Mariana Torres,Monitor,1,4200.0,Monterrey,4200.0,672.0

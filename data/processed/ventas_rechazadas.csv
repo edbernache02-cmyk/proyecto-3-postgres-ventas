@@ -1,0 +1,4 @@
+numero_fila,fecha,cliente,producto,cantidad,precio_unitario,ciudad,problemas
+10,2026-01-11,Pedro Sanchez,Mouse,,250.5,Puebla,cantidad faltante
+11,2026-01-12,Lucia Gomez,Laptop,1.0,,Ciudad de Mexico,precio faltante
+12,fecha_mal,Cliente Error,Monitor,-2.0,0.0,Puebla,fecha invalida; cantidad menor o igual a 0; precio menor o igual a 0

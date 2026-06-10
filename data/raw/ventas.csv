@@ -1,0 +1,12 @@
+fecha,cliente,producto,cantidad,precio_unitario,ciudad
+2026-01-03, Ana Lopez ,Laptop,1,14500.00,Ciudad de Mexico
+2026-01-04,Carlos Ruiz,Mouse,2,250.50,Guadalajara
+2026-01-05,Mariana Torres,Teclado,1,780.00,Monterrey
+2026-01-06,Jose Perez,Monitor,1,4200.00,Puebla
+2026-01-07, Lucia Gomez ,Mouse,3,250.50,Ciudad de Mexico
+2026-01-08,Carlos Ruiz,Laptop,1,14500.00,Guadalajara
+2026-01-09,Ana Lopez,Teclado,2,780.00,Ciudad de Mexico
+2026-01-10,Mariana Torres,Monitor,1,4200.00,Monterrey
+2026-01-11,Pedro Sanchez,Mouse,,250.50,Puebla
+2026-01-12,Lucia Gomez,Laptop,1,,Ciudad de Mexico
+fecha_mal,Cliente Error,Monitor,-2,0,Puebla
